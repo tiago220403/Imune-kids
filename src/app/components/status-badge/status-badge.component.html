@@ -1,0 +1,9 @@
+<span class="status-badge" [ngClass]="status">
+
+  @if (status === 'em-dia') {
+    Vacinas em dia
+  } @else {
+    {{ count }} {{ status }}
+  }
+
+</span>

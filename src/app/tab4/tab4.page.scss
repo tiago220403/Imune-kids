@@ -1,0 +1,31 @@
+.campaigns-content {
+    --background: #f7f5f0;
+}
+
+.campaigns-header {
+    margin: 24px 30px 18px;
+}
+
+.title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.title-icon {
+  width: 28px;
+  height: 28px;
+  object-fit: contain;
+}
+
+.campaigns-header h1 {
+    margin: 0;
+    color: #473c33;
+    font-weight: 800;
+}
+
+.campaigns-header p {
+    margin: 6px 0 0;
+    color: rgba(71, 60, 51, 0.65);
+    font-weight: 600;
+}

@@ -1,0 +1,21 @@
+<div class="modal-overlay">
+  <div class="modal-container">
+    <h2>Nova Criança</h2>
+
+    <div class="forms">
+      <label for="">Nome</label>
+      <input [(ngModel)]="childName" type="text" />
+    </div>
+
+    <div class="forms">
+      <label for="">Idade</label>
+      <input [(ngModel)]="childAge" type="text" />
+    </div>
+
+    <div class="modal-actions">
+      <button class="cancel-btn" (click)="close()">Cancelar</button>
+
+      <button class="save-btn" (click)="save()">Salvar</button>
+    </div>
+  </div>
+</div>

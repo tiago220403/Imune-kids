@@ -1,0 +1,109 @@
+// Header
+ion-toolbar {
+  --background: #ffffff;
+  --border-width: 0;
+}
+
+ion-header {
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+ion-header::after {
+  display: none;
+}
+
+ion-title {
+  color: #473c33;
+  font-weight: 800;
+}
+
+// Background
+.home {
+  --background: #f7f5f0;
+}
+
+// Card de boas vindas
+.welcome-card {
+  background: #473c33;
+  border-radius: 20px;
+  padding: 24px;
+  margin: 20px;
+}
+
+.welcome-card h1 {
+  font-weight: 800;
+  margin: 0 0 14px;
+  margin-bottom: 12px;
+}
+
+.welcome-card p {
+  color: #ffffffcc;
+  font-weight: 500;
+  margin: 0 0 24px;
+}
+
+.alert-badge {
+  display: inline-block;
+  background-color: #744942;
+  color: #f8978e;
+  border-radius: 20px;
+  border: 1px solid rgb(163, 75, 75);
+  padding: 10px 14px;
+}
+
+// Titulo da seção dos cards das crianças
+.section h2 {
+  color: #473c33cc;
+  font-weight: 800;
+  font-size: 16px;
+  margin: 0 24px;
+  letter-spacing: 0.5px;
+}
+
+// Seção de adicionar cards de outras crianças
+.add-child-card {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background: transparent;
+    border: 2px dashed #e4d7c8;
+    border-radius: 20px;
+    cursor: pointer;
+    color: #473c33cc;
+    transition: 0.2s ease;
+    will-change: transform;
+    font-weight: 800;
+    margin: 0 30px 24px;
+    width: calc(100% - 60px);
+    padding: 18px;
+}
+
+.add-child-card:hover {
+    transform: scale(1.01);
+}
+
+//Botão para ver todas as campanhas
+.section-campaign h2 {
+  margin: 0;
+}
+
+.section-campaign {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 0 30px 16px;
+}
+
+.see-all {
+  color: #abc270;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.see-all:hover {
+  opacity: 0.8;
+}
+
+
+

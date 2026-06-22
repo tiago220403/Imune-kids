@@ -1,0 +1,22 @@
+<ion-content class="vaccines-content">
+  <section class="vaccines-header">
+    <div class="title">
+    <img class="title-icon" src="assets/icons/syringe.png" alt="Seringa">
+    <h1>VACINAS</h1>
+    </div>
+    <p>Consulte as vacinas disponíveis</p>
+  </section>
+
+  <section>
+    @for (vaccine of vaccines; track vaccine.name) {
+      <div class="vaccine-card">
+        <h3>
+          {{vaccine.name}}
+        </h3>
+        <p>
+          {{vaccine.description}}
+        </p>
+      </div>
+    }
+  </section>
+</ion-content>

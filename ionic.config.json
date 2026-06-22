@@ -1,0 +1,7 @@
+{
+  "name": "Imune-Kids",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}

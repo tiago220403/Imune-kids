@@ -1,0 +1,53 @@
+<ion-content>
+  <ion-header>
+    <ion-toolbar>
+      <ion-buttons slot="start">
+        <ion-back-button defaultHref="/tabs/tab2"> </ion-back-button>
+      </ion-buttons>
+
+      <ion-title>Detalhes</ion-title>
+    </ion-toolbar>
+  </ion-header>
+
+  @if (child) {
+  <section class="child-details">
+    <div class="avatar" [style.background]="child.avatarColor">
+      {{child.initial}}
+    </div>
+
+    <h1>{{child.name}}</h1>
+
+    <p>{{child.age}}</p>
+
+    <div class="info-card">
+      <div class="details">
+        <div>
+          <app-progress-bar [progress]="child.progress"></app-progress-bar>
+          <p>{{child.progress}}% em dia</p>
+        </div>
+        <app-status-badge
+          [status]="child.vaccineStatus"
+          [count]="child.vaccineCount"
+        ></app-status-badge>
+      </div>
+
+      <div class="info">
+        <span>Vacinas</span>
+        <strong> {{child.vaccineCount}} </strong>
+      </div>
+
+      @if (child.pendingVaccines?.length > 0) {
+      <div class="pending-vaccines">
+        <h3>Vacinas que precisam de atenção</h3>
+
+        @for (vaccine of child.pendingVaccines; track vaccine) {
+        <span class="vaccine"> {{vaccine}} </span>
+        }
+      </div>
+      }
+    </div>
+
+    <button class="remove-btn" (click)="removeChild()">Remover criança</button>
+  </section>
+  }
+</ion-content>

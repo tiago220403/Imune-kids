@@ -1,0 +1,49 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-title>⭐ImuneKids</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="home">
+  <section class="welcome-card">
+    <h1>Olá, seja bem-vindo! 👋</h1>
+    <p>Acompanhe a vacinação das crianças com facilidade e praticidade.</p>
+
+    <span class="alert-badge"> ⚠️ vacinas precisam de atenção </span>
+  </section>
+
+  <section class="section">
+    <h2>SUAS CRIANÇAS</h2>
+
+    @for (child of children; track child.name) {
+
+    <app-child-card [child]="child"></app-child-card>
+
+    }
+
+    <button class="add-child-card" (click)="showAddChildModal = true">
+      ➕ Adicionar outra criança
+    </button>
+  </section>
+  <section class="section">
+    <div class="section-campaign">
+      <h2>CAMPANHAS ATIVAS</h2>
+
+      <span class="see-all" (click)="goToCampaigns()">Ver todas</span>
+    </div>
+
+    @for (campaign of campaigns; track campaign.title) {
+
+    <app-campaign-card [campaign]="campaign"></app-campaign-card>
+
+    }
+  </section>
+
+  @if (showAddChildModal) {
+  <app-add-child-modal
+    (closeModal)="showAddChildModal = false"
+    (saveChild)="addChild($event)"
+  >
+  </app-add-child-modal>
+  }
+</ion-content>

@@ -1,0 +1,33 @@
+<div class="child-card" (click)="openDetails()">
+  <div class="child-left">
+    <div class="avatar" [style.background-color]="child.avatarColor">
+      {{ child.initial }}
+    </div>
+
+    <div class="child-info">
+      <h3>
+        {{ child.name }}
+      </h3>
+      <p>
+        {{ child.age }}
+      </p>
+    </div>
+  </div>
+  <div class="child-right">
+    <div class="child-status">
+      <app-progress-bar [progress]="child.progress"></app-progress-bar>
+
+      <p>{{ child.progress }}% em dia</p>
+      <app-status-badge
+        [status]="child.vaccineStatus"
+        [count]="child.vaccineCount"
+      >
+      </app-status-badge>
+    </div>
+
+    <ion-icon
+      class="child-card-arrow"
+      name="chevron-forward-outline"
+    ></ion-icon>
+  </div>
+</div>

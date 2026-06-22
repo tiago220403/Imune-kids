@@ -1,0 +1,24 @@
+.status-badge {
+  display: inline-block;
+  padding: 6px 14px;
+
+  border-radius: 20px;
+
+  font-weight: 800;
+  font-size: 0.9rem;
+}
+
+.status-badge.atrasadas {
+  color: #d85a5a;
+  background: #f7d4d4;
+}
+
+.status-badge.pendentes {
+  color: #c48a16;
+  background: #fff0c7;
+}
+
+.status-badge.em-dia {
+  color: #6f8f2f;
+  background: #e8f3d2;
+}
