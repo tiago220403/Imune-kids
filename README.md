@@ -6,6 +6,8 @@ Imune-Kids é uma aplicação desenvolvida com Ionic e Angular para auxiliar no 
 
 O projeto demonstra desenvolvimento frontend com componentes reutilizáveis e serviços Angular. É um protótipo educacional: os perfis e estados vacinais são fictícios, inclusive os dados gerados aleatoriamente no cadastro. Não é um prontuário, fonte de orientação médica ou substituto da caderneta oficial de vacinação.
 
+![Tela inicial do protótipo com dados fictícios](docs/mobile.png)
+
 ---
 
 ## Tecnologias Utilizadas
@@ -123,3 +125,4 @@ A aplicação foi desenvolvida para funcionar em dispositivos móveis, tablets e
 ## Autor
 
 Desenvolvido por Tiago Portela Sabonário.
+
