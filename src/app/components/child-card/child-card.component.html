@@ -1,10 +1,10 @@
-<div class="child-card" (click)="openDetails()">
+<button type="button" class="child-card surface-card" (click)="openDetails()">
   <div class="child-left">
     <div class="avatar" [style.background-color]="child.avatarColor">
       {{ child.initial }}
     </div>
 
-    <div class="child-info">
+    <div class="child-info entry-copy">
       <h3>
         {{ child.name }}
       </h3>
@@ -14,7 +14,7 @@
     </div>
   </div>
   <div class="child-right">
-    <div class="child-status">
+    <div class="child-status entry-copy">
       <app-progress-bar [progress]="child.progress"></app-progress-bar>
 
       <p>{{ child.progress }}% em dia</p>
@@ -30,4 +30,4 @@
       name="chevron-forward-outline"
     ></ion-icon>
   </div>
-</div>
+</button>

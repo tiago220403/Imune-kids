@@ -1,15 +1,14 @@
-<ion-content class="campaigns-content">
-  <section class="campaigns-header">
-    <div class="title">
-      <img class="title-icon" src="assets/icons/notice.png" alt="" />
-      <h1>CAMPANHAS</h1>
-    </div>
-    <p>Veja todas as campanhas de vacinação disponíveis</p>
-  </section>
+<ion-content>
+  <div class="page-shell">
+    <section class="page-heading">
+      <h1>Campanhas</h1>
+      <p>Veja todas as campanhas de vacinação disponíveis</p>
+    </section>
 
-  <section class="section">
-    @for (campaign of campaigns; track campaign.title) {
-    <app-campaign-card [campaign]="campaign"></app-campaign-card>
-    }
-  </section>
+    <section class="section">
+      @for (campaign of campaigns; track campaign.title) {
+      <app-campaign-card [campaign]="campaign"></app-campaign-card>
+      }
+    </section>
+  </div>
 </ion-content>

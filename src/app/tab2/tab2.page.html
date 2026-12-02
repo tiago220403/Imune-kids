@@ -1,52 +1,52 @@
-<ion-content class="children-content">
-  <section class="section-header">
-    <div class="title">
-      <img class="title-icon" src="assets/icons/children.png" alt="Crianças" />
-      <h1>CRIANÇAS</h1>
-    </div>
-    <p>Acompanhe individualmente cada criança cadastrada</p>
-    <div class="search-box">
-      <input
-        type="text"
-        placeholder="Buscar Criança"
-        [(ngModel)]="searchTerm"
-      />
-    </div>
-
-    <div class="stats-children-card">
-      <div class="stats">
-        <span>Total de Crianças: </span>
-        <strong> 
-          {{totalChildren}} 
-        </strong>
+<ion-content>
+  <div class="page-shell">
+    <section class="page-heading">
+      <h1>Crianças</h1>
+      <p>Acompanhe individualmente cada criança cadastrada</p>
+      <div class="search-box">
+        <input
+          type="text"
+          placeholder="Buscar por nome"
+          aria-label="Buscar criança por nome"
+          [(ngModel)]="searchTerm"
+        />
       </div>
 
-      <div class="stats">
-        <span>Em dia: </span>
-        <strong> 
-          {{upToDateChildren}} 
-        </strong>
-      </div>
+      <div class="stats-children-card">
+        <div class="stats">
+          <span>Total de crianças</span>
+          <strong>
+            {{totalChildren}}
+          </strong>
+        </div>
 
-      <div class="stats">
-        <span>Pendentes: </span>
-        <strong> 
-          {{pendingChildren}} 
-        </strong>
-      </div>
+        <div class="stats">
+          <span>Em dia</span>
+          <strong>
+            {{upToDateChildren}}
+          </strong>
+        </div>
 
-      <div class="stats">
-        <span>Atrasadas: </span>
-        <strong> 
-          {{delayedChildren}} 
-        </strong>
-      </div>
-    </div>
-  </section>
-  <section class="section">
-    @for (child of filteredChildren; track child.name) {
+        <div class="stats">
+          <span>Pendentes</span>
+          <strong>
+            {{pendingChildren}}
+          </strong>
+        </div>
 
-    <app-child-card [child]="child"></app-child-card>
-    }
-  </section>
+        <div class="stats">
+          <span>Atrasadas</span>
+          <strong>
+            {{delayedChildren}}
+          </strong>
+        </div>
+      </div>
+    </section>
+    <section class="section">
+      @for (child of filteredChildren; track child.name) {
+
+      <app-child-card [child]="child"></app-child-card>
+      }
+    </section>
+  </div>
 </ion-content>

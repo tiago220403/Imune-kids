@@ -1,109 +1,115 @@
-// Header
-ion-toolbar {
-  --background: #ffffff;
-  --border-width: 0;
-}
-
 ion-header {
-  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+  box-shadow: none;
 }
 
 ion-header::after {
   display: none;
 }
 
+ion-toolbar {
+  --background: var(--app-surface);
+  --color: var(--app-accent);
+  --border-color: var(--app-border);
+  --padding-start: max(var(--app-gutter), calc((100% - var(--app-width)) / 2));
+}
+
 ion-title {
-  color: #473c33;
-  font-weight: 800;
+  padding-inline: 0;
+  font-weight: 700;
 }
 
-// Background
-.home {
-  --background: #f7f5f0;
-}
-
-// Card de boas vindas
 .welcome-card {
-  background: #473c33;
-  border-radius: 20px;
-  padding: 24px;
-  margin: 20px;
+  padding: clamp(22px, 5vw, 40px);
+  border: 1px solid #35766a;
+  border-radius: 14px;
+  background: #12483e;
+  color: #fff;
 }
 
 .welcome-card h1 {
-  font-weight: 800;
-  margin: 0 0 14px;
-  margin-bottom: 12px;
+  margin: 0;
 }
 
 .welcome-card p {
-  color: #ffffffcc;
-  font-weight: 500;
-  margin: 0 0 24px;
+  margin: 8px 0 18px;
+  color: #d5eae3;
+  line-height: 1.5;
 }
 
 .alert-badge {
   display: inline-block;
-  background-color: #744942;
-  color: #f8978e;
-  border-radius: 20px;
-  border: 1px solid rgb(163, 75, 75);
-  padding: 10px 14px;
+  border-radius: 6px;
+  padding: 6px 10px;
+  background: #f8eac9;
+  color: #684708;
+  font-size: 0.875rem;
+  font-weight: 600;
 }
 
-// Titulo da seção dos cards das crianças
+.section {
+  margin-top: 28px;
+}
+
+.section > h2 {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+}
+
 .section h2 {
-  color: #473c33cc;
-  font-weight: 800;
-  font-size: 16px;
-  margin: 0 24px;
-  letter-spacing: 0.5px;
-}
-
-// Seção de adicionar cards de outras crianças
-.add-child-card {
-    display: flex;
-    align-items: center;
-    gap: 8px;
-    background: transparent;
-    border: 2px dashed #e4d7c8;
-    border-radius: 20px;
-    cursor: pointer;
-    color: #473c33cc;
-    transition: 0.2s ease;
-    will-change: transform;
-    font-weight: 800;
-    margin: 0 30px 24px;
-    width: calc(100% - 60px);
-    padding: 18px;
-}
-
-.add-child-card:hover {
-    transform: scale(1.01);
-}
-
-//Botão para ver todas as campanhas
-.section-campaign h2 {
-  margin: 0;
+  margin: 0 0 8px;
+  font-size: 1.125rem;
+  font-weight: 700;
 }
 
 .section-campaign {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  margin: 0 30px 16px;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+
+.section-campaign h2 {
+  margin: 0;
+}
+
+.add-child-card,
+.see-all {
+  min-height: 44px;
+  padding: 10px 14px;
+  background: transparent;
+  color: var(--app-accent);
+  font-size: 0.875rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.add-child-card {
+  margin-top: 2px;
+  border: 1px solid var(--app-border);
+  border-radius: 8px;
+  background: var(--app-surface);
+}
+
+.add-child-card:hover,
+.see-all:hover {
+  background: var(--app-tint);
 }
 
 .see-all {
-  color: #abc270;
-  font-weight: 700;
-  cursor: pointer;
-  transition: 0.2s ease;
+  border-radius: 8px;
+  white-space: nowrap;
 }
 
-.see-all:hover {
-  opacity: 0.8;
+@media (min-width: 760px) {
+  .page-shell {
+    display: grid;
+    grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+    column-gap: 24px;
+  }
+
+  .welcome-card {
+    grid-column: 1 / -1;
+  }
 }
-
-
-

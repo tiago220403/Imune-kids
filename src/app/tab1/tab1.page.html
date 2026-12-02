@@ -1,43 +1,45 @@
 <ion-header>
   <ion-toolbar>
-    <ion-title>⭐ImuneKids</ion-title>
+    <ion-title>Imune Kids</ion-title>
   </ion-toolbar>
 </ion-header>
 
 <ion-content class="home">
-  <section class="welcome-card">
-    <h1>Olá, seja bem-vindo! 👋</h1>
-    <p>Acompanhe a vacinação das crianças com facilidade e praticidade.</p>
+  <div class="page-shell">
+    <section class="welcome-card">
+      <h1>Acompanhamento vacinal</h1>
+      <p>Consulte a situação vacinal das crianças e as campanhas ativas.</p>
 
-    <span class="alert-badge"> ⚠️ vacinas precisam de atenção </span>
-  </section>
+      <span class="alert-badge">Vacinas que precisam de atenção</span>
+    </section>
 
-  <section class="section">
-    <h2>SUAS CRIANÇAS</h2>
+    <section class="section">
+      <h2>Suas crianças</h2>
 
-    @for (child of children; track child.name) {
+      @for (child of children; track child.name) {
 
-    <app-child-card [child]="child"></app-child-card>
+      <app-child-card [child]="child"></app-child-card>
 
-    }
+      }
 
-    <button class="add-child-card" (click)="showAddChildModal = true">
-      ➕ Adicionar outra criança
-    </button>
-  </section>
-  <section class="section">
-    <div class="section-campaign">
-      <h2>CAMPANHAS ATIVAS</h2>
+      <button class="add-child-card" (click)="showAddChildModal = true">
+        + Adicionar criança
+      </button>
+    </section>
+    <section class="section">
+      <div class="section-campaign">
+        <h2>Campanhas ativas</h2>
 
-      <span class="see-all" (click)="goToCampaigns()">Ver todas</span>
-    </div>
+        <button type="button" class="see-all" (click)="goToCampaigns()">Ver todas</button>
+      </div>
 
-    @for (campaign of campaigns; track campaign.title) {
+      @for (campaign of campaigns; track campaign.title) {
 
-    <app-campaign-card [campaign]="campaign"></app-campaign-card>
+      <app-campaign-card [campaign]="campaign"></app-campaign-card>
 
-    }
-  </section>
+      }
+    </section>
+  </div>
 
   @if (showAddChildModal) {
   <app-add-child-modal

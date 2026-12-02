@@ -1,59 +1,14 @@
-// Seção das campanhas das ativas
 .campaign-card {
-    margin: 14px 30px;
-    padding: 18px;
-    background: white;
-    border-radius: 20px;
-    border-left: 6px solid #ABC270;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    cursor: pointer;
-    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
-    transition: all 0.2s ease;
-}
-
-.campaign-card:hover {
-    transform: scale(1.01);
-}
-
-.campaign-content {
-    display: flex;
-    flex-direction: column;
+  margin-bottom: 8px;
 }
 
 .campaign-badge {
-    display: inline-block;
-    width: fit-content;
-    padding: 4px 10px;
-    margin-bottom: 10px;
-    border-radius: 20px;
-    background: #E8F3D2;
-    color: #7F9E43;
-    font-size: 0.8rem;
-    font-weight: 800;
-    will-change: transform;
-}
-
-.campaign-card h3 {
-    margin: 0 0 6px;
-    color: #473C33;
-    font-size: 1rem;
-    font-weight: 800;
-}
-
-.campaign-card p {
-    margin: 0;
-    color: rgba(71, 60, 51, 0.65);
-    font-weight: 600;
-}
-
-.campaign-arrow {
-    color: rgba(0, 0, 0, 0.35);
-    font-size: 1.1rem;
-    transition: transform 0.2s ease;
-}
-
-.campaign-card:hover .campaign-arrow {
-    transform: translateX(4px);
+  display: inline-block;
+  margin-bottom: 8px;
+  border-radius: 5px;
+  padding: 4px 8px;
+  background: var(--app-tint);
+  color: var(--app-accent);
+  font-size: 0.75rem;
+  font-weight: 700;
 }

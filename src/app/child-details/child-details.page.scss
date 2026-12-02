@@ -1,113 +1,71 @@
-ion-content {
-  --background: #f7f5f0;
-}
-
 ion-toolbar {
-  --background: #473c33;
+  --background: var(--app-surface);
+  --color: var(--app-text);
+  --border-color: var(--app-border);
 }
 
 .child-details {
-  padding: 30px;
-  text-align: center;
-}
-
-.child-details h1 {
-  color: #473c33;
-  font-weight: 800;
-}
-
-.child-details p {
-  color: rgba(71, 60, 51, 0.7);
-  font-weight: 600;
+  max-width: 40rem;
 }
 
 .avatar {
-  width: 90px;
-  height: 90px;
-  border-radius: 50%;
-  margin: 20px auto;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  color: white;
-  font-size: 2rem;
-  font-weight: 800;
+  display: grid;
+  width: 56px;
+  height: 56px;
+  place-items: center;
+  margin-bottom: 12px;
+  border-radius: 12px;
+  box-shadow: inset 0 0 0 100px rgb(255 255 255 / 70%);
+  color: #172d2a;
+  font-size: 1.5rem;
+  font-weight: 700;
 }
 
 .info-card {
-  background: white;
-  border-radius: 20px;
-  padding: 20px;
   margin-top: 20px;
 }
 
-.details {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-
-  margin-bottom: 20px;
-}
-
-.details p {
-  margin: 6px 0 0;
-  color: rgba(71, 60, 51, 0.7);
-  font-weight: 800;
-}
-
+.details,
 .info {
   display: flex;
   justify-content: space-between;
-  padding: 10px 0;
+  align-items: center;
+  gap: 12px;
 }
 
-.info span {
-  color: rgba(71, 60, 51, 0.7);
-  font-weight: 600;
+.details p {
+  margin-top: 6px;
 }
 
-.info strong {
-  color: #473c33;
-  font-weight: 800;
-}
-
+.info,
 .pending-vaccines {
-  margin-top: 20px;
-  text-align: left;
-}
-
-.pending-vaccines h3 {
-  margin: 0 0 12px;
-  color: #473c33;
-  font-size: 1rem;
-  font-weight: 800;
+  margin-top: 14px;
+  padding-top: 14px;
+  border-top: 1px solid var(--app-border);
 }
 
 .vaccine {
   display: inline-block;
-  margin: 4px 6px 4px 0;
-  padding: 8px 12px;
-  border-radius: 20px;
-  background: #fff0c7;
-  color: #c48a16;
-  font-weight: 800;
-  font-size: 0.9rem;
+  margin: 4px 8px 0 0;
+  padding: 6px 8px;
+  border-radius: 6px;
+  background: #fcf0d3;
+  color: #73500c;
+  font-size: 0.875rem;
 }
 
 .remove-btn {
-  margin-top: 24px;
-  width: 100%;
-  padding: 14px;
-  border: none;
-  border-radius: 16px;
-  background: #e57373;
-  color: white;
+  min-height: 44px;
+  margin-top: 20px;
+  padding: 10px 14px;
+  border: 1px solid #efc9cb;
+  border-radius: 8px;
+  background: var(--app-surface);
+  color: #8f2d31;
   font-weight: 700;
   cursor: pointer;
-  transition: 0.2s ease;
-  will-change: transform;
 }
 
 .remove-btn:hover {
-  transform: scale(1.01);
+  background: #fce8e9;
 }

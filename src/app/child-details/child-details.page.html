@@ -1,16 +1,17 @@
-<ion-content>
-  <ion-header>
-    <ion-toolbar>
-      <ion-buttons slot="start">
-        <ion-back-button defaultHref="/tabs/tab2"> </ion-back-button>
-      </ion-buttons>
+<ion-header>
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-back-button defaultHref="/tabs/tab2"> </ion-back-button>
+    </ion-buttons>
 
-      <ion-title>Detalhes</ion-title>
-    </ion-toolbar>
-  </ion-header>
+    <ion-title>Detalhes</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content>
 
   @if (child) {
-  <section class="child-details">
+  <section class="child-details page-shell">
     <div class="avatar" [style.background]="child.avatarColor">
       {{child.initial}}
     </div>
@@ -19,8 +20,8 @@
 
     <p>{{child.age}}</p>
 
-    <div class="info-card">
-      <div class="details">
+    <div class="info-card surface-card">
+      <div class="details entry-copy">
         <div>
           <app-progress-bar [progress]="child.progress"></app-progress-bar>
           <p>{{child.progress}}% em dia</p>
