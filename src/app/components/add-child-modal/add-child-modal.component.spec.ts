@@ -9,8 +9,7 @@ describe('AddChildModalComponent', () => {
 
   beforeEach(waitForAsync(() => {
     TestBed.configureTestingModule({
-      declarations: [ AddChildModalComponent ],
-      imports: [IonicModule.forRoot()]
+      imports: [AddChildModalComponent, IonicModule.forRoot()]
     }).compileComponents();
 
     fixture = TestBed.createComponent(AddChildModalComponent);

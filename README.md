@@ -4,7 +4,9 @@
 
 Imune-Kids é uma aplicação desenvolvida com Ionic e Angular para auxiliar no acompanhamento da vacinação infantil. O aplicativo permite cadastrar crianças, visualizar a situação vacinal, consultar vacinas pendentes e acompanhar campanhas de vacinação.
 
-O projeto foi desenvolvido com foco em boas práticas de desenvolvimento frontend, componentização e organização de código.
+O projeto demonstra desenvolvimento frontend com componentes reutilizáveis e serviços Angular. É um protótipo educacional: os perfis e estados vacinais são fictícios, inclusive os dados gerados aleatoriamente no cadastro. Não é um prontuário, fonte de orientação médica ou substituto da caderneta oficial de vacinação.
+
+![Tela inicial do protótipo com dados fictícios](docs/mobile.png)
 
 ---
 
@@ -64,20 +66,43 @@ O projeto foi desenvolvido com foco em boas práticas de desenvolvimento fronten
 Clone o repositório:
 
 ```bash
-git clone URL_DO_REPOSITORIO
+git clone https://github.com/tiago220403/Imune-kids.git
+cd Imune-kids
 ```
 
 Instale as dependências:
 
 ```bash
-npm install
+npm ci
 ```
 
 Execute o projeto:
 
 ```bash
-ionic serve
+npm start
 ```
+
+Use Node.js 22 (versão 22.12 ou superior) e abra http://localhost:4200. Não é necessário instalar a CLI do Ionic globalmente.
+
+Para compilar a versão de produção:
+
+```bash
+npm run build
+```
+
+Para executar a suíte Jasmine/Karma com Chrome instalado:
+
+```bash
+npm test -- --watch=false --browsers=ChromeHeadless
+```
+
+Os dados são mantidos em memória pelos serviços e voltam ao estado inicial ao recarregar a página. Não há cadastro de contas, backend ou persistência nesta versão.
+
+## Validação
+
+- Compilação de produção concluída com Node.js 22.20.0.
+- Suíte Jasmine/Karma: 16 testes de criação de componentes e serviços passaram após corrigir a configuração dos componentes standalone e dos dados de teste. Essa suíte não substitui testes de ponta a ponta.
+- A auditoria de dependências durante `npm ci` registrou alertas. Antes de uso em produção, revise e atualize as dependências em uma branch separada.
 
 ---
 
@@ -100,3 +125,4 @@ A aplicação foi desenvolvida para funcionar em dispositivos móveis, tablets e
 ## Autor
 
 Desenvolvido por Tiago Portela Sabonário.
+
