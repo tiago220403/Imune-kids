@@ -9,8 +9,7 @@ describe('StatusBadgeComponent', () => {
 
   beforeEach(waitForAsync(() => {
     TestBed.configureTestingModule({
-      declarations: [ StatusBadgeComponent ],
-      imports: [IonicModule.forRoot()]
+      imports: [StatusBadgeComponent, IonicModule.forRoot()]
     }).compileComponents();
 
     fixture = TestBed.createComponent(StatusBadgeComponent);

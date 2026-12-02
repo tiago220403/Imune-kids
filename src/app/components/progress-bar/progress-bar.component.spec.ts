@@ -9,8 +9,7 @@ describe('ProgressBarComponent', () => {
 
   beforeEach(waitForAsync(() => {
     TestBed.configureTestingModule({
-      declarations: [ ProgressBarComponent ],
-      imports: [IonicModule.forRoot()]
+      imports: [ProgressBarComponent, IonicModule.forRoot()]
     }).compileComponents();
 
     fixture = TestBed.createComponent(ProgressBarComponent);
