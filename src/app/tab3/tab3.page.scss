@@ -12,3 +12,13 @@
 .vaccine-card + .vaccine-card {
   border-top: 1px solid var(--app-border);
 }
+
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .vaccine-card {
+    transition: transform 160ms ease;
+  }
+
+  .vaccine-card:hover {
+    transform: scale(1.01);
+  }
+}

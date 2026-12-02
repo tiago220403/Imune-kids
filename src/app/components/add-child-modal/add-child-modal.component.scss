@@ -68,3 +68,13 @@
   background: var(--app-accent);
   color: var(--app-surface);
 }
+
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .cancel-btn, .save-btn {
+    transition: transform 160ms ease;
+  }
+
+  .cancel-btn:hover, .save-btn:hover {
+    transform: scale(1.01);
+  }
+}

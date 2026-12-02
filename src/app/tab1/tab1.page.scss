@@ -113,3 +113,13 @@ ion-title {
     grid-column: 1 / -1;
   }
 }
+
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .add-child-card {
+    transition: transform 160ms ease;
+  }
+
+  .add-child-card:hover {
+    transform: scale(1.01);
+  }
+}
